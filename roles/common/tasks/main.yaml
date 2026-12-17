@@ -1,0 +1,15 @@
+- name: msg-1
+  debug: 
+   msg: "hii from msg-1"
+
+- name: msg-2
+  debug: 
+   msg: "hii from msg-2"
+
+- name: msg-3
+  debug: 
+   msg: "hii from msg-3"
+
+- name: msg-4
+  debug: 
+   msg: "hii from msg-4"
