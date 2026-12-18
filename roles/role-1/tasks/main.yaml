@@ -3,5 +3,8 @@
   import_role:
    name: common
   when: OS == "Redhat" 
+  loop:
+  - ramesh
+  - suresh
   tags: 
   - hi

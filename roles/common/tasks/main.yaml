@@ -1,11 +1,10 @@
 - name: msg-1
   debug: 
    msg: "hii from msg-1"
-  
 
 - name: msg-2
   debug: 
-   msg: "hii from msg-2"
+   msg: "hii from msg-2 {{ item }}"
 
 - name: msg-3
   debug: 
