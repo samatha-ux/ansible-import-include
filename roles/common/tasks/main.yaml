@@ -7,7 +7,7 @@
    msg: "hii from msg-2"
 
 - name: msg-3
-  debuggg: 
+  debug: 
    msg: "hii from msg-3"
 
 - name: msg-4
