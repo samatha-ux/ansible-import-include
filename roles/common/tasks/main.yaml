@@ -6,6 +6,10 @@
   debug: 
    msg: "hii from msg-2"
 
+- name: change the var
+  set_fact: #we can create variable in tasks using set_fact
+   OS: "Debin"
+
 - name: msg-3
   debug: 
    msg: "hii from msg-3"
