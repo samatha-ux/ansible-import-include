@@ -1,8 +1,7 @@
 - name: msg-1
   debug: 
    msg: "hii from msg-1"
-  tags:
-  - hi
+  
 
 - name: msg-2
   debug: 
